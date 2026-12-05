@@ -1,0 +1,11 @@
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\bin\Debug\Library Manegement System.exe.config
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\bin\Debug\Library Manegement System.exe
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\bin\Debug\Library Manegement System.pdb
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\obj\Debug\Library Manegement System.csproj.AssemblyReference.cache
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\obj\Debug\Library_Manegement_System.LoginForm.resources
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\obj\Debug\Library_Manegement_System.BooksPage.resources
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\obj\Debug\Library_Manegement_System.Properties.Resources.resources
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\obj\Debug\Library Manegement System.csproj.GenerateResource.cache
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\obj\Debug\Library Manegement System.csproj.CoreCompileInputs.cache
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\obj\Debug\Library Manegement System.exe
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\Library Manegement System\obj\Debug\Library Manegement System.pdb

@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Library Manegement System\\Library Manegement System.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "LibraryServer\\LibraryServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "LibraryClient\\LibraryClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

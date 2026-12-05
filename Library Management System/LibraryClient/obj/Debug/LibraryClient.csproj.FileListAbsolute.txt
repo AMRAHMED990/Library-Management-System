@@ -1,0 +1,6 @@
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\LibraryClient\bin\Debug\LibraryClient.exe
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\LibraryClient\bin\Debug\LibraryClient.pdb
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\LibraryClient\obj\Debug\LibraryClient.csproj.AssemblyReference.cache
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\LibraryClient\obj\Debug\LibraryClient.csproj.CoreCompileInputs.cache
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\LibraryClient\obj\Debug\LibraryClient.exe
+C:\Users\amrok\OneDrive\Desktop\Library-Management-System-2\Library Management System\LibraryClient\obj\Debug\LibraryClient.pdb
